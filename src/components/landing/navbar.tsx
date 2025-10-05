@@ -1,8 +1,8 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { MessageSquare } from 'lucide-react';
 
 export function Navbar() {
     return (
@@ -11,9 +11,13 @@ export function Navbar() {
                 <div className="flex h-16 items-center justify-between">
                     {/* Logo */}
                     <Link href="/" className="flex items-center space-x-2">
-                        <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-blue-600 to-purple-600">
-                            <MessageSquare className="h-6 w-6 text-white" />
-                        </div>
+                        <Image
+                            src="/logo.png"
+                            alt="MessageHub Logo"
+                            width={40}
+                            height={40}
+                            className="rounded-lg"
+                        />
                         <span className="text-xl font-bold text-gray-900">MessageHub</span>
                     </Link>
 

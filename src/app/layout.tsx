@@ -11,6 +11,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "MessageHub - Unify Your Communications",
   description: "Integrate all your communication channels and automatically create action items from messages.",
+  icons: {
+    icon: '/logo.png',
+    shortcut: '/logo.png',
+    apple: '/logo.png',
+  },
 };
 
 export default function RootLayout({

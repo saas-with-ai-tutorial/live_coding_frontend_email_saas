@@ -1,7 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { MessageSquare, Twitter, Github, Linkedin } from 'lucide-react';
+import Image from 'next/image';
+import { Twitter, Github, Linkedin } from 'lucide-react';
 
 export function Footer() {
     return (
@@ -11,9 +12,13 @@ export function Footer() {
                     {/* Brand */}
                     <div className="col-span-1">
                         <Link href="/" className="flex items-center space-x-2 mb-4">
-                            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-blue-600 to-purple-600">
-                                <MessageSquare className="h-6 w-6 text-white" />
-                            </div>
+                            <Image
+                                src="/logo.png"
+                                alt="MessageHub Logo"
+                                width={40}
+                                height={40}
+                                className="rounded-lg"
+                            />
                             <span className="text-xl font-bold text-white">MessageHub</span>
                         </Link>
                         <p className="text-sm text-gray-400 mb-4">

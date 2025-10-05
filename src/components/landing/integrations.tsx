@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 
@@ -7,50 +8,42 @@ const integrations = [
     {
         name: 'Gmail',
         description: 'Email',
-        color: 'bg-red-100 text-red-700',
-        logo: '📧',
+        logo: '/logos/gmail.svg',
     },
     {
         name: 'Slack',
         description: 'Team Chat',
-        color: 'bg-purple-100 text-purple-700',
-        logo: '💬',
+        logo: '/logos/slack.svg',
     },
     {
         name: 'WhatsApp',
         description: 'Messaging',
-        color: 'bg-green-100 text-green-700',
-        logo: '📱',
+        logo: '/logos/whatsapp.svg',
     },
     {
         name: 'Outlook',
         description: 'Email',
-        color: 'bg-blue-100 text-blue-700',
-        logo: '📮',
+        logo: '/logos/outlook.svg',
     },
     {
         name: 'Telegram',
         description: 'Messaging',
-        color: 'bg-cyan-100 text-cyan-700',
-        logo: '✈️',
+        logo: '/logos/telegram.svg',
     },
     {
         name: 'Discord',
         description: 'Community',
-        color: 'bg-indigo-100 text-indigo-700',
-        logo: '🎮',
+        logo: '/logos/discord.svg',
     },
     {
         name: 'Microsoft Teams',
         description: 'Collaboration',
-        color: 'bg-violet-100 text-violet-700',
-        logo: '👥',
+        logo: '/logos/teams.svg',
     },
     {
         name: 'LinkedIn',
         description: 'Professional',
-        color: 'bg-blue-100 text-blue-700',
-        logo: '💼',
+        logo: '/logos/linkedin.svg',
     },
 ];
 
@@ -80,7 +73,15 @@ export function Integrations() {
                             className="hover:shadow-xl transition-all hover:-translate-y-1 cursor-pointer border-2 hover:border-gray-300"
                         >
                             <CardContent className="pt-6 pb-6 text-center">
-                                <div className="text-5xl mb-3">{integration.logo}</div>
+                                <div className="flex justify-center mb-3">
+                                    <Image
+                                        src={integration.logo}
+                                        alt={`${integration.name} logo`}
+                                        width={64}
+                                        height={64}
+                                        className="object-contain"
+                                    />
+                                </div>
                                 <h3 className="font-semibold text-gray-900 mb-1">
                                     {integration.name}
                                 </h3>

@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 
@@ -80,19 +81,19 @@ export function Hero() {
                         </div>
                     </div>
 
-                    {/* Right Content - Image Placeholder */}
+                    {/* Right Content - Hero Image */}
                     <div className="relative hidden lg:block">
-                        <div className="relative aspect-square rounded-2xl bg-gradient-to-br from-blue-100 to-purple-100 p-8 shadow-2xl">
-                            {/* Dashboard Preview Mockup */}
-                            <div className="h-full w-full rounded-xl bg-white shadow-lg p-6 flex items-center justify-center">
-                                <div className="text-center space-y-4">
-                                    <div className="w-32 h-32 mx-auto bg-gradient-to-br from-blue-600 to-purple-600 rounded-2xl flex items-center justify-center">
-                                        <svg className="w-16 h-16 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
-                                        </svg>
-                                    </div>
-                                    <p className="text-gray-500 text-sm">Dashboard Preview</p>
-                                </div>
+                        <div className="relative aspect-square rounded-2xl bg-gradient-to-br from-blue-100 to-purple-100 p-8 shadow-2xl overflow-hidden">
+                            {/* Woman Working Image */}
+                            <div className="h-full w-full rounded-xl overflow-hidden shadow-lg">
+                                <Image
+                                    src="/images/hero-woman-laptop.jpg"
+                                    alt="Professional woman working on laptop"
+                                    width={600}
+                                    height={600}
+                                    className="object-cover h-full w-full"
+                                    priority
+                                />
                             </div>
 
                             {/* Floating Elements */}
